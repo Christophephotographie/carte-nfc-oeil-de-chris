@@ -1,14 +1,15 @@
 BEGIN:VCARD
 VERSION:3.0
-N:;Christophe;;;
-FN:Christophe - L’Œil de Chris
+N:L’Œil de Chris;Christophe;;;
+FN:Christophe L’Œil de Chris
 ORG:L’Œil de Chris
 TITLE:Photographe
 TEL;TYPE=CELL:+33617860248
 EMAIL;TYPE=INTERNET:loeildechris@gmail.com
-URL:https://www.instagram.com/loeil_de_chris/
+URL;TYPE=INSTAGRAM:https://www.instagram.com/loeil_de_chris/
+URL;TYPE=WORK:https://christophephotographie.github.io/carte-nfc-oeil-de-chris/
 ADR;TYPE=WORK:;;;Marseille;;;
-NOTE:Instagram : @Loeil_de_chris
+NOTE:📍 Marseille & ailleurs\n📷 La photographie au gré de mon regard\n📸 Événementiel • Photos de famille\n✉️ Projets photo & collaborations en DM\n\nWhatsApp : https://wa.me/33617860248
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUEBAQEAwU
  EBAQGBQUGCA0ICAcHCBALDAkNExAUExIQEhIUFx0ZFBYcFhISGiMaHB4fISEhFBkkJyQg
  Jh0gISD/2wBDAQUGBggHCA8ICA8gFRIVICAgICAgICAgICAgICAgICAgICAgICAgICAgI
